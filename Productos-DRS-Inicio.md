@@ -1,4 +1,4 @@
-**ALCANCE **
+**ALCANCE**
 
 **Desarrollo del Sitio Web:**
 Crear un sitio web interactivo y atractivo utilizando tecnologías web avanzadas.
