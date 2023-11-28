@@ -734,10 +734,10 @@ normal'><span style='font-size:16.0pt;font-family:"Arial",sans-serif;
 mso-fareast-font-family:Arial'><o:p>&nbsp;</o:p></span></b></p>
 
 
-*  Alumnos: | Isaí Reyes Peña
-*  -- | --
-*   | Irving Zárate Reyes
-*  | Eduardo Tomas Feria Ortiz
+                                            Alumnos: | Isaí Reyes Peña
+                                                  -- | --
+                                                     | Irving Zárate Reyes
+                                                     | Eduardo Tomas Feria Ortiz
 
 
 
