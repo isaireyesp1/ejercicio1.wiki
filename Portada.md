@@ -636,7 +636,7 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
  </w:LatentStyles>
 </xml><![endif]-->
 <style>
-<!--
+
  /* Font Definitions */
  @font-face
 	{font-family:"Cambria Math";
@@ -688,7 +688,7 @@ div.WordSection1
 	font-size:12.0pt;
 	font-family:"Times New Roman",serif;}
 </style>
-<![endif]-->
+
 </head>
 
 <body lang=ES-MX style='tab-interval:35.4pt;word-wrap:break-word'>
