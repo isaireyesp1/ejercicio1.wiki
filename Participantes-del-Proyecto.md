@@ -1,7 +1,7 @@
 # Participantes del proyecto
  | **Nombre** | **Rol** | 
   |------------|-----|
-  |@| Lider del Proyecto :isairp1:
-  |@|Programador y Analista :computer: :question:
-  |@| Diseñadora :irving:
-  |@ | Tester :tomas:
+  |@| Lider del Proyecto :Isai Reyes Peña:
+  |@|Programador y Analista :Eduardo Tomas Feria Ortiz:
+  |@| Diseñadora :Irving Zarate Reyes:
+  |@ | Tester :Isai Reyes Peña:
