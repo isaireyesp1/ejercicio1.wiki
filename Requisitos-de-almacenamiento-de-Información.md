@@ -634,9 +634,7 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Smart Link"/>
  </w:LatentStyles>
-</xml><![endif]-->
-
-<![endif]-->
+</xml>
 </head>
 
 <body lang=ES-MX style='tab-interval:35.4pt;word-wrap:break-word'>
