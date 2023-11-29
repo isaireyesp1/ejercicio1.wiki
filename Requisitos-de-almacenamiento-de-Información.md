@@ -651,7 +651,11 @@ style='font-family:"Arial",sans-serif;mso-fareast-font-family:Arial'><o:p>&nbsp;
 RF-01 | GESTIONAR   USUARIOS
 -- | --
 Objetivos   asociados | OBJ-02 Gestionar   los usuarios
-Requisitos   asociados | RF-01 Alta del usuario    RF-02 Baja de los usuarios   RF-03 Modificación de los datos de los usuarios    RF-04 Consultar usuarios   RF-05 Usuarios más destacados
+Requisitos   asociados | RF-01 Alta del usuario    
+RF-02 Baja de los usuarios  
+ RF-03 Modificación de los datos de los usuarios   
+ RF-04 Consultar usuarios  
+ RF-05 Usuarios más destacados
 Descripción | El sistema deberá almacenar, los datos de los   usuarios y sus movimientos que realicen.
 Datos   específicos | Registro de Usuarios.   Inicio de Sesión.   Recuperación de Contraseña.   Perfil de Usuario.   Roles y Permisos.   Creación, Edición y Eliminación de Usuarios.   Bloqueo/Desbloqueo de Usuarios.   Historial de Actividad de Usuario.   Notificaciones de Actividad.
 Intervalo temporal | Solo presente
