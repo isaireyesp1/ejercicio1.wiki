@@ -738,7 +738,7 @@ mso-fareast-font-family:Arial'>Heroica Ciudad de Tlaxiaco, Oaxaca.<o:p></o:p></s
 
 <p class=MsoNormal align=right style='text-align:right'><i style='mso-bidi-font-style:
 normal'><span style='font-size:11.0pt;font-family:"Arial",sans-serif;
-mso-fareast-font-family:Arial'>Miércoles, 01 de noviembre del 2023.<o:p></o:p></span></i></p>
+mso-fareast-font-family:Arial'>Miércoles, 28 de noviembre del 2023.<o:p></o:p></span></i></p>
 
 <!--EndFragment-->
 </body>
