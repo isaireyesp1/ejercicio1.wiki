@@ -125,7 +125,7 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="footer"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="index heading"/>
-  <w:LsdException Locked="false" Priority="35" SemiHidden="true"
+  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
    UnhideWhenUsed="true" QFormat="true" Name="caption"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="table of figures"/>
@@ -359,8 +359,8 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Table Web 2"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Table Web 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Balloon Text"/>
+  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
+   UnhideWhenUsed="true" Name="Balloon Text"/>
   <w:LsdException Locked="false" Priority="39" Name="Table Grid"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Table Theme"/>
@@ -636,7 +636,7 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
  </w:LatentStyles>
 </xml><![endif]-->
 <style>
-
+<!--
  /* Font Definitions */
  @font-face
 	{font-family:"Cambria Math";
@@ -670,7 +670,7 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
-
+-->
 </style>
 <!--[if gte mso 10]>
 <style>
@@ -688,7 +688,7 @@ div.WordSection1
 	font-size:12.0pt;
 	font-family:"Times New Roman",serif;}
 </style>
-<!--
+<![endif]-->
 </head>
 
 <body lang=ES-MX style='tab-interval:35.4pt;word-wrap:break-word'>
@@ -715,9 +715,9 @@ style='font-size:16.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
 Arial'>Materia: <b style='mso-bidi-font-weight:normal'>Fundamentos de
 Ingeniería de Software<o:p></o:p></b></span></p>
 
-<p class=MsoNormal align=center style='text-align:center'><span
-style='font-size:16.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-Arial'><o:p>&nbsp;</o:p></span></p>
+<p class=MsoNormal style='tab-stops:78.55pt'><span style='font-size:16.0pt;
+font-family:"Arial",sans-serif;mso-fareast-font-family:Arial'><span
+style='mso-tab-count:1'>                  </span><o:p></o:p></span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span
 style='font-size:16.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
@@ -796,4 +796,3 @@ mso-fareast-font-family:Arial'>Miércoles, 01 de noviembre del 2023.<o:p></o:p><
 </body>
 
 </html>
-
