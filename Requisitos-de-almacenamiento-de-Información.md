@@ -1,5 +1,4 @@
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -11,16 +10,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
 href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<link rel=Edit-Time-Data
-href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_editdata.mso">
-<!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-w\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]-->
 <link rel=themeData
 href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
 <link rel=colorSchemeMapping
@@ -29,7 +18,7 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
-  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackMoves/>
   <w:TrackFormatting/>
   <w:HyphenationZone>21</w:HyphenationZone>
   <w:PunctuationKerning/>
@@ -724,21 +713,6 @@ Estabilidad | Alta
 Comentarios | Ninguno
 
 
-
-<p class=MsoNormal style='page-break-after:avoid'><span style='font-family:
-"Arial",sans-serif;mso-fareast-font-family:Arial;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
- id="image15.png" o:spid="_x0000_i1025" type="#_x0000_t75" alt="Diagrama&#10;&#10;Descripción generada automáticamente"
- style='width:441.75pt;height:247.5pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_image005.png"
-  o:title="Diagrama&#10;&#10;Descripción generada automáticamente"/>
-</v:shape><![endif]--><![if !vml]><img width=589 height=330
-src="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_image006.gif"
-alt="Diagrama&#10;&#10;Descripción generada automáticamente" v:shapes="image15.png"><![endif]></span><o:p></o:p></p>
-
-<p class=MsoNormal style='margin-bottom:10.0pt;border:none;mso-padding-alt:
-31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><a name="_heading=h.3rdcrjn"></a><i
-style='mso-bidi-font-style:normal'><span style='font-size:9.0pt;color:#1F497D'>Ilustración
-8 Modelo de casos Gestión de productos<o:p></o:p></span></i></p>
 
 <!--EndFragment-->
 </body>
