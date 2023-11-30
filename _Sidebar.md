@@ -17,7 +17,7 @@ ___
 ## [Requisitos Funcionales ](https://github.com/isaireyesp1/ejercicio1/wiki/Requisitos-Funcionales)
 ## [Diagrama de Casos de Uso](https://github.com/isaireyesp1/ejercicio1/wiki/Diagrama-de-Casos-de-Uso)
 
-## [Casos de Uso del Sistema ](https://github.com/Christopherg2/Oaxaqueando/wiki/Casos-de-uso-del-sistema)
+## [Casos de Uso del Sistema ](https://github.com/isaireyesp1/ejercicio1/wiki/Casos-de-Uso-del-Sistema)
 ## [Requisitos No Funcionales ](https://github.com/Christopherg2/Oaxaqueando/wiki/Requisitos-no-Funcionales)
 
 ## [Diagrama de Clases ](https://github.com/Christopherg2/Oaxaqueando/wiki/Diagrama-de-Clases)
