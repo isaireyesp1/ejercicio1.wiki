@@ -1,5 +1,5 @@
 
-![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/c2a50faf-aa86-44eb-9589-a3d50c157d93)
+
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -651,6 +651,7 @@ DE INFORMACION <o:p></o:p></span></b></p>
 <p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
 style='font-family:"Arial",sans-serif;mso-fareast-font-family:Arial'><o:p>&nbsp;</o:p></span></b></p>
 
+![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/c2a50faf-aa86-44eb-9589-a3d50c157d93)
 
 RF-01 | GESTIONAR   USUARIOS
 -- | --
