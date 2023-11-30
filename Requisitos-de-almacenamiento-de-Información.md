@@ -653,13 +653,13 @@ style='font-family:"Arial",sans-serif;mso-fareast-font-family:Arial'><o:p>&nbsp;
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/c2a50faf-aa86-44eb-9589-a3d50c157d93)
 
- RF-01 GESTIONAR   USUARIOS
+ RI-01 GESTIONAR   USUARIOS
 
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/4cce5a35-c9d6-405a-b1c3-a6bd50491b86)
 
-RF-01 | GESTIONAR   USUARIOS
+RI-01 | GESTIONAR   USUARIOS
 -- | --
 Objetivos   asociados | OBJ-02 Gestionar   los usuarios
 Requisitos   asociados | RF-01 Alta del usuario \nRF-02 Baja de los usuarios  RF-03 Modificación de los datos de los usuarios   RF-04 Consultar usuarios RF-05 Usuarios más destacados
@@ -678,13 +678,13 @@ Comentarios | Ninguno
 
 
 
-RF-02 GESTIONAR   VENTAS
+RI-02 GESTIONAR   VENTAS
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/be4c4c2a-3c23-4b40-904c-0771763cfd8a)
 
 
-RF-02 | GESTIONAR   VENTAS
+RI-02 | GESTIONAR   VENTAS
 -- | --
 Objetivos   asociados | OBJ-03 Gestionar   las ventas
 Requisitos   asociados | RF-01 Alta de la venta   RF-02 Baja de las ventas   RF-03 Modificación de los datos de las ventas    RF-04 Consultar ventas   RF-05 Ventas mas grandes
@@ -699,14 +699,14 @@ Comentarios | Ninguno
 
 
 
-RF-03 GESTIONAR   PRODUCTOS
+RI-03 GESTIONAR   PRODUCTOS
 
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/ae52da52-5855-42ba-905b-389068d15581)
 
 
-RF-03 | GESTIONAR   PRODUCTOS
+RI-03 | GESTIONAR   PRODUCTOS
 -- | --
 Objetivos   asociados | OBJ-01 Gestionar   los productos
 Requisitos   asociados | RF-01 Alta de los productos.   RF-02 Baja de los productos.   RF-03 Modificación de los datos de los productos.    RF-04 Consultar los productos.
