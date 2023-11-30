@@ -1,10 +1,9 @@
 
 La metodología Scrum es un marco de trabajo ágil que organiza el trabajo en iteraciones llamadas "sprints", entregando incrementos de producto al final de cada uno. Define roles como Scrum Master, Product Owner y Equipo de Desarrollo, y utiliza un backlog de producto para gestionar las funcionalidades. Las reuniones clave incluyen Sprint Planning, Daily Scrum, Revisión del Sprint y Retrospectiva del Sprint. Scrum se basa en la transparencia, inspección y adaptación para permitir una entrega rápida y adaptarse a cambios en los requisitos del proyecto.
 
-**Roles en Scrum:**
+**ROLES EN SCRUM:**
 
 **Scrum Master:**
-
 Facilita el proceso Scrum, elimina obstáculos y ayuda a garantizar que el equipo siga las prácticas y reglas de Scrum.
 
 **Product Owner:**
@@ -13,7 +12,7 @@ Representa los intereses del cliente y del negocio. Define y prioriza los elemen
 **Equipo de Desarrollo:**
 Profesionales encargados de entregar el incremento de producto en cada iteración. Son autoorganizados y multifuncionales.
 
-**Eventos de Scrum:**
+**EVENTOS DE SCRUM:**
 
 **Sprint:**
 Un período de tiempo fijo (generalmente 2-4 semanas) durante el cual se realiza el trabajo y se produce un incremento de producto.
@@ -30,7 +29,7 @@ Al final del sprint, el equipo de desarrollo presenta el trabajo completado y el
 **Retrospectiva del Sprint:**
 Al final del sprint, el equipo de desarrollo revisa su desempeño y busca mejoras en sus procesos.
 
-**Artefactos de Scrum:**
+**ARTEFACTOS DE SCRUM:**
 
 **Product Backlog:**
 Una lista priorizada de funcionalidades, mejoras y correcciones necesarias para el producto.
@@ -41,7 +40,7 @@ Los elementos seleccionados del Product Backlog para el sprint actual.
 **Incremento de Producto:**
 La versión potencialmente entregable del producto al final de cada sprint.
 
-**Principios de Scrum:**
+**PRINCIPIOS DE SCRUM:**
 
 **Transparencia:**
 La información clave debe ser visible y comprensible para todos los implicados.
