@@ -1,8 +1,6 @@
 # INDICE
 
-## [Productos DRS Inicio ](https://github.com/isaireyesp1/ejercicio1/wiki/Productos-DRS-Inicio)
-## [Portada ](https://github.com/isaireyesp1/ejercicio1/wiki/Portada)
-## [Índice](https://github.com/isaireyesp1/ejercicio1/wiki/Indice)
+
 
 ## [Participantes del Proyecto](https://github.com/isaireyesp1/ejercicio1/wiki/Participantes-del-Proyecto)
 ## [Descripción del Sistema Actual ](https://github.com/isaireyesp1/ejercicio1/wiki/Descripci%C3%B3n-del-Sistema)
