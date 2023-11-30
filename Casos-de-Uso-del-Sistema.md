@@ -773,17 +773,17 @@ Comentarios | Ninguno
 
 ### RF-04 CONSULTAR   USUARIOS
 
-
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/72f386c0-bfef-4812-9f24-2dff49e050ed)
 
-
+<br>
 
 
 RF-04 | CONSULTAR   USUARIOS
 -- | --
-Objetivos   asociados | ●         Acceso a la Información de Usuario   ●         Visualización de Perfiles   ●         Búsqueda Eficiente   ●         Gestión de Cuentas de Usuario   ●         Atención al Cliente   ●         Personalización de la Experiencia del Usuario   ●         Segmentación de Usuarios
-Requisitos   asociados | ●         Autenticación y Autorización   ●         Protección de Datos Personales   ●         Control de Acceso Granular   ●         Búsqueda Eficiente   ●         Registro de Auditoría   ●         Protección contra la Exposición de   Datos Sensibles
+Objetivos   asociados | ●         Acceso a la Información de Usuario   <br>●         Visualización de Perfiles   <br>●         Búsqueda Eficiente   <br>●         Gestión de Cuentas de Usuario   <br>●         Atención al Cliente   <br>●         Personalización de la Experiencia del Usuario   <br>●         Segmentación de Usuarios
+Requisitos   asociados | ●         Autenticación y Autorización   <br>●         Protección de Datos Personales   <br>●         Control de Acceso Granular   <br>●         Búsqueda Eficiente   <br>●         Registro de Auditoría   <br>●         Protección contra la Exposición de   Datos Sensibles
 Descripción | se refiere a la función que permite a los   usuarios autorizados y/o administradores acceder y obtener información sobre   los perfiles de usuarios registrados en la plataforma. Esta acción es   fundamental para la gestión de cuentas de usuario y para proporcionar   servicios personalizados
 Precondición | El usuario que intenta consultar la   información de otros usuarios debe estar autenticado de manera segura en el   sistema, lo que significa que ha iniciado sesión con sus credenciales válidas   (nombre de usuario y contraseña o algún otro método de autenticación) y tiene   los permisos necesarios para acceder a la información de usuario.
 Secuencia   normal | Paso | Acción
