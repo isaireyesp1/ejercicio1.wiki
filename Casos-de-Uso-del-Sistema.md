@@ -721,9 +721,11 @@ Frecuencia esperada | 1 vez / hora
 Comentarios | Ninguno
 
 
+<br>
+<br>
+<br>
 
-
-RF-03  MODIFICACIÓN   DE LOS DATOS DE LOS USUARIOS
+### RF-03  MODIFICACIÓN   DE LOS DATOS DE LOS USUARIOS
 
 
 
@@ -737,8 +739,8 @@ RF-03  MODIFICACIÓN   DE LOS DATOS DE LOS USUARIOS
 
 RF-03 | MODIFICACIÓN   DE LOS DATOS DE LOS USUARIOS
 -- | --
-Objetivos   asociados | ●         Mantener Datos Precisos.   ●         Mejorar la Experiencia del Usuario.   ●         Cumplir con la Regulación de Privacidad.   ●         Proteger la Seguridad de la Cuenta.   ●         Mantener el Perfil del Usuario.   ●         Registrar Cambios.   ●         Reducción de la Carga de Soporte al Cliente.
-Requisitos   asociados | ●         Autenticación y Autorización   ●         Confirmación de Identidad   ●         Validación de Datos de Entrada   ●         Historial de Cambios   ●         Notificación de Cambios   ●         Cumplimiento Legal y de Privacidad
+Objetivos   asociados | ●         Mantener Datos Precisos.   <br>●         Mejorar la Experiencia del Usuario.   <br>●         Cumplir con la Regulación de Privacidad.   <br>●         Proteger la Seguridad de la Cuenta.   <br>●         Mantener el Perfil del Usuario.   <br>●         Registrar Cambios.   <br>●         Reducción de la Carga de Soporte al Cliente.
+Requisitos   asociados | ●         Autenticación y Autorización   <br>●         Confirmación de Identidad   <br>●         Validación de Datos de Entrada   <br>●         Historial de Cambios   <br>●         Notificación de Cambios   <br>●         Cumplimiento Legal y de Privacidad
 Descripción | Permite a los usuarios y/o administradores   actualizar, editar o cambiar la información personal y de perfil de un   usuario registrado en la plataforma. Esta acción es fundamental para mantener   los perfiles de usuario actualizados, corregir datos erróneos y garantizar la   precisión de la información en el sistema.
 Precondición | El usuario que   intenta modificar sus datos debe estar autenticado y haber iniciado sesión en   su cuenta.
 Secuencia   normal | Paso | Acción
@@ -759,11 +761,13 @@ Frecuencia   esperada | 10 veces / hora
 Comentarios | Ninguno
 
 
+<br>
+<br>
+<br>
 
 
 
-
-RF-04 CONSULTAR   USUARIOS
+### RF-04 CONSULTAR   USUARIOS
 
 
 
