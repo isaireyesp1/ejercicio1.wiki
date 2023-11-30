@@ -642,6 +642,18 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 <!--StartFragment-->
 
 
+![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/dc8c7e1b-5345-445c-a7ef-1db8cdd2d732)
+
+
+RF-01 ALTA DE   USUARIO (REGISTRAR USUARIOS)
+
+
+
+
+![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/7d7ac3a8-fa9b-44bc-b9b6-a4eec1b7e776)
+
+
+
 RF-01 | ALTA DE   USUARIO (REGISTRAR USUARIOS)
 -- | --
 Objetivos   asociados | Aumentar la base de usuarios
@@ -664,7 +676,79 @@ Comentarios | Ninguno
 
 
 
+
+RF-02 BAJA DE   LOS USUARIOS (ELIMINAR USUARIOS)
+
+
+
+![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/34976140-c93f-40b1-959c-2dac01e86433)
+
+
+
+RF-02 | BAJA DE   LOS USUARIOS (ELIMINAR USUARIOS)
+-- | --
+Objetivos   asociados | ●         Gestión de la Base de Datos.   ●         Seguridad de Datos.   ●         Cumplimiento Normativo.   ●         Reducción de Cargas del Servidor.   ●         Liberación de Nombres de Usuario.   ●         Ahorro de Recursos.   ●         Seguridad Informática.
+Requisitos   asociados | ●         Autenticación del Administrador.   ●         Confirmación de Eliminación.   ●         Registros de Auditoría.   ●         Proceso de Eliminación Segura.   ●         Notificación al Usuario.   ●         Cumplimiento Legal.   ●         Permisos y Roles de Usuario.
+Descripción | La eliminación   de usuarios es una funcionalidad crítica en cualquier sistema que involucre   registros de usuario. A través de esta acción, los administradores pueden   retirar cuentas de usuarios por diversas razones, como cuentas inactivas,   cuentas duplicadas, violaciones de políticas de la plataforma o peticiones de   los propios usuarios.
+Precondición | El usuario que realiza la acción de   eliminación debe estar autenticado y tener los permisos adecuados. Esto   podría requerir que el usuario sea un administrador o tenga un rol específico   que le permita realizar esta acción.
+Secuencia   normal | Paso | Acción
+1 | Autenticación y Autorización:   El usuario que   intenta eliminar a otro usuario debe autenticarse en el sistema,   proporcionando sus credenciales (por ejemplo, nombre de usuario y   contraseña).   El sistema   verifica las credenciales y autoriza al usuario para llevar a cabo la acción   de eliminación.
+2 | Identificación del Usuario a Eliminar:   El usuario   autorizado identifica al usuario que se va a eliminar. Esto se puede hacer   buscando el nombre de usuario, dirección de correo electrónico u otro   identificador único.
+3 | Confirmación de Eliminación (Opcional):   En algunos   casos, el sistema puede requerir una confirmación adicional por parte del   usuario que se eliminará.   El usuario a   eliminar podría recibir una notificación de que su cuenta está programada   para ser eliminada y se le da la oportunidad de confirmar o cancelar la   eliminación.
+4 | Notificación al Usuario:   Si es   necesario, el usuario a eliminar podría recibir una notificación sobre la   eliminación inminente de su cuenta, proporcionando información sobre cómo   descargar o recuperar sus datos si es relevante.
+5 | Ejecución de la Eliminación:   Una vez que se   han cumplido todas las condiciones y confirmaciones necesarias, el usuario   autorizado ejecuta la acción de eliminación en el sistema.
+6 | Eliminación de Datos:   El sistema   procede a eliminar de manera segura y permanente todos los datos asociados   con la cuenta de usuario, incluyendo la información personal, registros de   actividad y cualquier otro dato relacionado.
+Postcondición | El usuario seleccionado ha sido eliminado de   manera permanente del sistema y ya no tiene acceso a su cuenta ni a sus   datos.
+Excepción | Paso | Acción
+6 | Acceso No Autorizado:   Si un usuario   intenta eliminar a otro usuario o su propia cuenta sin los permisos   adecuados, se debe generar una excepción de "Acceso No Autorizado".   En este caso, el sistema debe notificar al usuario que no tiene los permisos   necesarios para realizar la eliminación y proporcionar información sobre a   quién contactar o qué pasos seguir para solicitar la eliminación de la   cuenta.
+Rendimiento | Paso | Cola de   tiempo
+6 | 3 segundos
+Frecuencia esperada | 1 vez / hora
+Comentarios | Ninguno
+
+
+
+
+RF-03  MODIFICACIÓN   DE LOS DATOS DE LOS USUARIOS
+
+
+
+
+
+![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/0b09dab6-68f5-4cd3-91fe-d7845919dea2)
+
+
+   
+	
+
+RF-03 | MODIFICACIÓN   DE LOS DATOS DE LOS USUARIOS
+-- | --
+Objetivos   asociados | ●         Mantener Datos Precisos.   ●         Mejorar la Experiencia del Usuario.   ●         Cumplir con la Regulación de Privacidad.   ●         Proteger la Seguridad de la Cuenta.   ●         Mantener el Perfil del Usuario.   ●         Registrar Cambios.   ●         Reducción de la Carga de Soporte al Cliente.
+Requisitos   asociados | ●         Autenticación y Autorización   ●         Confirmación de Identidad   ●         Validación de Datos de Entrada   ●         Historial de Cambios   ●         Notificación de Cambios   ●         Cumplimiento Legal y de Privacidad
+Descripción | Permite a los usuarios y/o administradores   actualizar, editar o cambiar la información personal y de perfil de un   usuario registrado en la plataforma. Esta acción es fundamental para mantener   los perfiles de usuario actualizados, corregir datos erróneos y garantizar la   precisión de la información en el sistema.
+Precondición | El usuario que   intenta modificar sus datos debe estar autenticado y haber iniciado sesión en   su cuenta.
+Secuencia   normal | Paso | Acción
+1 | Autenticación y Autorización:   El usuario   inicia sesión en su cuenta utilizando sus credenciales (nombre de usuario y   contraseña, o autenticación de dos factores).   El sistema   verifica la autenticación y otorga acceso al perfil del usuario.
+2 | Selección de Datos a Modificar:   El usuario   selecciona los campos o datos específicos que desea modificar en su perfil.
+3 | Ingreso de Nuevos Datos:   El usuario   ingresa los nuevos datos o actualizaciones en los campos seleccionados.
+4 | Validación de Datos de Entrada:   El sistema   valida los datos ingresados por el usuario para asegurarse de que cumplan con   los requisitos mínimos y sean seguros.
+5 | Verificación de Identidad (si es necesario):   Si se requiere   una verificación adicional, el sistema puede pedir al usuario que confirme su   identidad, generalmente mediante la contraseña actual o un método de   autenticación de dos factores.
+6 | Confirmación de Cambios :   En algunos   casos, el sistema puede solicitar una confirmación por parte del usuario   antes de aplicar los cambios, especialmente si se trata de modificaciones   importantes o sensibles.
+7 | Aplicación de Cambios:   Una vez que se   han validado los datos y, si es necesario, se ha confirmado la acción, el   sistema aplica los cambios en el perfil del usuario.
+8 | Registro de Auditoría:   El sistema   registra la modificación en un registro de auditoría, incluyendo detalles   como quién realizó la modificación, cuándo se realizó y qué cambios se   efectuaron.
+Postcondición | Los datos de   usuario seleccionados se han modificado con éxito y reflejan la información   ingresada por el usuario.
+Excepción | Paso | Acción
+8 | Falta de Autorización:   Cuando un   usuario intenta modificar los datos de otro usuario sin los permisos   adecuados, se debe generar una excepción de "Falta de   Autorización". En este caso, el sistema debe notificar al usuario que no   tiene los permisos necesarios para realizar la modificación y proporcionar   información sobre cómo obtener la autorización adecuada.
+Rendimiento | Paso | Cola de   tiempo
+8 | 200 segundos
+Frecuencia   esperada | 10 veces / hora
+Comentarios | Ninguno
+
+
+
 <!--EndFragment-->
 </body>
 
 </html>
+
+
