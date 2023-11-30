@@ -23,4 +23,4 @@ ___
 ## [Diagrama de Clases ](https://github.com/isaireyesp1/ejercicio1/wiki/Diagrama-de-Clases)
 
 ## [Metodología de Desarrollo](https://github.com/isaireyesp1/ejercicio1/wiki/Metodolog%C3%ADa-de-Desarrollo)
-## [Conclusión](https://github.com/Christopherg2/Oaxaqueando/wiki/Conclusi%C3%B3n)
+## [Conclusión](https://github.com/isaireyesp1/ejercicio1/wiki/Conclusion)
