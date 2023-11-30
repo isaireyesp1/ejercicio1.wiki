@@ -1,3 +1,7 @@
+
+![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/c2a50faf-aa86-44eb-9589-a3d50c157d93)
+
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
