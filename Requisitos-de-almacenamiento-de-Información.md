@@ -670,7 +670,16 @@ Estabilidad | Alta
 Comentarios | Ninguno
 
 
+
+
+
+
+
+
+
+
 RF-02 GESTIONAR   VENTAS
+
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/be4c4c2a-3c23-4b40-904c-0771763cfd8a)
 
@@ -685,12 +694,36 @@ Intervalo temporal | Solo presente
 Estabilidad | Alta
 Comentarios | Ninguno
 
+
+
+
+
+
+RF-03 GESTIONAR   PRODUCTOS
+
+
+
+![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/ae52da52-5855-42ba-905b-389068d15581)
+
+
+RF-03 | GESTIONAR   PRODUCTOS
+-- | --
+Objetivos   asociados | OBJ-01 Gestionar   los productos
+Requisitos   asociados | RF-01 Alta de los productos.   RF-02 Baja de los productos.   RF-03 Modificación de los datos de los productos.    RF-04 Consultar los productos.
+Descripción | Se ocupa de   supervisar y organizar toda la información relacionada con los productos o   servicios que la empresa ofrece a sus clientes.
+Datos   específicos | Registro de Productos.   Edición de Productos.   Eliminar Productos.   Gestión de Inventario.   Categorización y Etiquetado.   Precios y Descuentos.   Imágenes y Multimedia.   Control de Versiones.   Historial de Cambios.   Gestión de Proveedores.
+Intervalo temporal | Solo presente
+Estabilidad | Alta
+Comentarios | Ninguno
+
+
+
+
+
 <!--EndFragment-->
 </body>
 
 </html>
-
-
 
 
 
