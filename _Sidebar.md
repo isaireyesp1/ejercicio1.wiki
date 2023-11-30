@@ -20,7 +20,7 @@ ___
 ## [Casos de Uso del Sistema ](https://github.com/isaireyesp1/ejercicio1/wiki/Casos-de-Uso-del-Sistema)
 ## [Requisitos No Funcionales ](https://github.com/isaireyesp1/ejercicio1/wiki/Requisitos-no-funcionales)
 
-## [Diagrama de Clases ](https://github.com/Christopherg2/Oaxaqueando/wiki/Diagrama-de-Clases)
+## [Diagrama de Clases ](https://github.com/isaireyesp1/ejercicio1/wiki/Diagrama-de-Clases)
 
 ## [Metodología de Desarrollo](https://github.com/Christopherg2/Oaxaqueando/wiki/Metodolog%C3%ADa-de-desarrollo)
 ## [Conclusión](https://github.com/Christopherg2/Oaxaqueando/wiki/Conclusi%C3%B3n)
