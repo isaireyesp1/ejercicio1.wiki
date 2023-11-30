@@ -10,7 +10,7 @@ ___
 
 ## [Participantes del Proyecto](https://github.com/isaireyesp1/ejercicio1/wiki/Participantes-del-Proyecto)
 ## [Descripción del Sistema Actual ](https://github.com/isaireyesp1/ejercicio1/wiki/Descripci%C3%B3n-del-Sistema)
-## [Objetivo del Sistema ](https://github.com/Christopherg2/Oaxaqueando/wiki/Objetivo-del-Sistema)
+## [Objetivo del Sistema ](https://github.com/isaireyesp1/ejercicio1/wiki/Objetivos-del-sistema)
 
 ## [Catálogo de Requisitos del Sistema](https://github.com/Christopherg2/Oaxaqueando/wiki/Cat%C3%A1logo-de-requisitos-del-Sistema)
 ## [Requisitos de Almacenamiento de Información](https://github.com/Christopherg2/Oaxaqueando/wiki/Requisitos-de-almacenamiento-de-informaci%C3%B3n)
