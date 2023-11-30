@@ -650,11 +650,13 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 <br>
 
 ### RF-01 ALTA DE   USUARIO (REGISTRAR USUARIOS)
+<br>
 
 
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/7d7ac3a8-fa9b-44bc-b9b6-a4eec1b7e776)
+<br>
 
 
 
@@ -692,6 +694,7 @@ Comentarios | Ninguno
 
 
 ### RF-02 BAJA DE   LOS USUARIOS (ELIMINAR USUARIOS)
+<br>
 
 
 
@@ -726,6 +729,7 @@ Comentarios | Ninguno
 <br>
 
 ### RF-03  MODIFICACIÓN   DE LOS DATOS DE LOS USUARIOS
+<br>
 
 
 
