@@ -654,6 +654,9 @@ style='font-family:"Arial",sans-serif;mso-fareast-font-family:Arial'><o:p>&nbsp;
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/c2a50faf-aa86-44eb-9589-a3d50c157d93)
 
  RF-01 GESTIONAR   USUARIOS
+
+
+
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/4cce5a35-c9d6-405a-b1c3-a6bd50491b86)
 
 RF-01 | GESTIONAR   USUARIOS
@@ -667,8 +670,30 @@ Estabilidad | Alta
 Comentarios | Ninguno
 
 
+RF-02 GESTIONAR   VENTAS
+
+![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/be4c4c2a-3c23-4b40-904c-0771763cfd8a)
+
+
+RF-02 | GESTIONAR   VENTAS
+-- | --
+Objetivos   asociados | OBJ-03 Gestionar   las ventas
+Requisitos   asociados | RF-01 Alta de la venta   RF-02 Baja de las ventas   RF-03 Modificación de los datos de las ventas    RF-04 Consultar ventas   RF-05 Ventas mas grandes
+Descripción | El sistema deberá almacenar, los datos de las   ventas realizadas, así también los cambios realizados
+Datos   específicos | Registro de Ventas.   Gestión de Clientes.   Catálogo de Productos.   Cotizaciones.   Gestión de Inventarios.   Descuentos y Promociones.   Facturación y Comprobantes.   Gestión de Pagos.   Registro de Envío.
+Intervalo temporal | Solo presente
+Estabilidad | Alta
+Comentarios | Ninguno
 
 <!--EndFragment-->
 </body>
 
 </html>
+
+
+
+
+
+
+
+
