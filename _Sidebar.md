@@ -7,9 +7,8 @@ ___
 ## [Productos DRS Inicio ](https://github.com/isaireyesp1/ejercicio1/wiki/Productos-DRS-Inicio)
 ## [Portada ](https://github.com/isaireyesp1/ejercicio1/wiki/Portada)
 ## [Índice](https://github.com/isaireyesp1/ejercicio1/wiki/Indice)
-## [Lista de Figuras](https://github.com/Christopherg2/Oaxaqueando/wiki/Lista-de-Figuras)
-## [Lista de Tablas](https://github.com/Christopherg2/Oaxaqueando/wiki/Lista-de-Tablas)
-## [Participantes del Proyecto](https://github.com/Christopherg2/Oaxaqueando/wiki/Participantes-del-proyecto)
+
+## [Participantes del Proyecto](https://github.com/isaireyesp1/ejercicio1/wiki/Participantes-del-Proyecto)
 ## [Descripción del Sistema Actual ](https://github.com/Christopherg2/Oaxaqueando/wiki/Descripci%C3%B3n-del-Sistema-Actual)
 ## [Objetivo del Sistema ](https://github.com/Christopherg2/Oaxaqueando/wiki/Objetivo-del-Sistema)
 
