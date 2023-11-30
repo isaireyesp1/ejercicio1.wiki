@@ -703,8 +703,8 @@ mso-fareast-font-family:Arial'><o:p>&nbsp;</o:p></span></b></p>
 
 Alumnos: | Isaí Reyes Peña
 -- | --
-| Irving Zárate Reyes
-| Eduardo Tomas Feria Ortiz
+ | Irving Zárate Reyes
+ | Eduardo Tomas Feria Ortiz
 
 
 
