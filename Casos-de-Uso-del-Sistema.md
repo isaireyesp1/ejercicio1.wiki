@@ -640,12 +640,16 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 
 <body lang=ES-MX style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
+<div align="center">
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/dc8c7e1b-5345-445c-a7ef-1db8cdd2d732)
 
+<br>
+<br>
+<br>
 
-RF-01 ALTA DE   USUARIO (REGISTRAR USUARIOS)
+### RF-01 ALTA DE   USUARIO (REGISTRAR USUARIOS)
 
 
 
@@ -677,7 +681,17 @@ Comentarios | Ninguno
 
 
 
-RF-02 BAJA DE   LOS USUARIOS (ELIMINAR USUARIOS)
+
+
+
+
+
+<br>
+<br>
+<br>
+
+
+### RF-02 BAJA DE   LOS USUARIOS (ELIMINAR USUARIOS)
 
 
 
@@ -1060,7 +1074,7 @@ Frecuencia   esperada | 2000 veces / semana
 Comentarios | Ninguno
 
 
-
+</div>
 <!--EndFragment-->
 </body>
 
