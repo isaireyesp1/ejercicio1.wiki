@@ -1,4 +1,4 @@
-# Proyecto Final
+# INDICE
 
 ## [Productos DRS Inicio ](https://github.com/isaireyesp1/ejercicio1/wiki/Productos-DRS-Inicio)
 ## [Portada ](https://github.com/isaireyesp1/ejercicio1/wiki/Portada)
