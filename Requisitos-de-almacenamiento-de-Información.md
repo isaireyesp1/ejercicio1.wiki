@@ -654,7 +654,8 @@ style='font-family:"Arial",sans-serif;mso-fareast-font-family:Arial'><o:p>&nbsp;
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/c2a50faf-aa86-44eb-9589-a3d50c157d93)
 
 RF-01 | GESTIONAR   USUARIOS
-![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/4cce5a35-c9d6-405a-b1c3-a6bd50491b86)
+
+
 
 -- | --
 Objetivos   asociados | OBJ-02 Gestionar   los usuarios
