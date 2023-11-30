@@ -654,6 +654,8 @@ style='font-family:"Arial",sans-serif;mso-fareast-font-family:Arial'><o:p>&nbsp;
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/c2a50faf-aa86-44eb-9589-a3d50c157d93)
 
 RF-01 | GESTIONAR   USUARIOS
+![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/4cce5a35-c9d6-405a-b1c3-a6bd50491b86)
+
 -- | --
 Objetivos   asociados | OBJ-02 Gestionar   los usuarios
 Requisitos   asociados | RF-01 Alta del usuario \nRF-02 Baja de los usuarios  RF-03 Modificación de los datos de los usuarios   RF-04 Consultar usuarios RF-05 Usuarios más destacados
