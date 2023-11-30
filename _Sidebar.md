@@ -15,7 +15,7 @@ ___
 ## [Catálogo de Requisitos del Sistema](https://github.com/isaireyesp1/ejercicio1/wiki/Catalogo-de-Requisitos-del-sistema)
 ## [Requisitos de Almacenamiento de Información](https://github.com/isaireyesp1/ejercicio1/wiki/Requisitos-de-almacenamiento-de-Informaci%C3%B3n)
 ## [Requisitos Funcionales ](https://github.com/isaireyesp1/ejercicio1/wiki/Requisitos-Funcionales)
-## [Diagrama de Casos de Uso](https://github.com/Christopherg2/Oaxaqueando/wiki/Diagrama-de-casos-de-uso)
+## [Diagrama de Casos de Uso](https://github.com/isaireyesp1/ejercicio1/wiki/Diagrama-de-Casos-de-Uso)
 
 ## [Casos de Uso del Sistema ](https://github.com/Christopherg2/Oaxaqueando/wiki/Casos-de-uso-del-sistema)
 ## [Requisitos No Funcionales ](https://github.com/Christopherg2/Oaxaqueando/wiki/Requisitos-no-Funcionales)
