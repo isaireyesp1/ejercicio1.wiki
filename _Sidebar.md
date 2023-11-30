@@ -4,7 +4,7 @@
 ___
 # Proyecto Final
 
-## [Productos DRS Inicio ](https://github.com/Christopherg2/Oaxaqueando/wiki/Producto-DRS-Inicio)
+## [Productos DRS Inicio ](https://github.com/isaireyesp1/ejercicio1/wiki/Productos-DRS-Inicio)
 ## [Portada ](https://github.com/isaireyesp1/ejercicio1/wiki/Portada)
 ## [Índice](https://github.com/Christopherg2/Oaxaqueando/wiki/%C3%8Dndice)
 ## [Lista de Figuras](https://github.com/Christopherg2/Oaxaqueando/wiki/Lista-de-Figuras)
