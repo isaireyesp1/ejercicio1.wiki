@@ -12,7 +12,7 @@ ___
 ## [Descripción del Sistema Actual ](https://github.com/isaireyesp1/ejercicio1/wiki/Descripci%C3%B3n-del-Sistema)
 ## [Objetivo del Sistema ](https://github.com/isaireyesp1/ejercicio1/wiki/Objetivos-del-sistema)
 
-## [Catálogo de Requisitos del Sistema](https://github.com/Christopherg2/Oaxaqueando/wiki/Cat%C3%A1logo-de-requisitos-del-Sistema)
+## [Catálogo de Requisitos del Sistema](https://github.com/isaireyesp1/ejercicio1/wiki/Catalogo-de-Requisitos-del-sistema)
 ## [Requisitos de Almacenamiento de Información](https://github.com/Christopherg2/Oaxaqueando/wiki/Requisitos-de-almacenamiento-de-informaci%C3%B3n)
 ## [Requisitos Funcionales ](https://github.com/Christopherg2/Oaxaqueando/wiki/Requisitos-Funcionales)
 ## [Diagrama de Casos de Uso](https://github.com/Christopherg2/Oaxaqueando/wiki/Diagrama-de-casos-de-uso)
