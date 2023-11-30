@@ -1,4 +1,4 @@
-# [HOME](https://github.com/Christopherg2/Oaxaqueando/wiki)
+# [HOME](https://github.com/isaireyesp1/ejercicio1/wiki)
 ## **Bienvenida**
 ## **Links**
 ___
