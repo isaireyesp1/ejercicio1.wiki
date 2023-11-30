@@ -701,8 +701,8 @@ Comentarios | Ninguno
 
 RF-02 | BAJA DE   LOS USUARIOS (ELIMINAR USUARIOS)
 -- | --
-Objetivos   asociados | ●         Gestión de la Base de Datos.   ●         Seguridad de Datos.   ●         Cumplimiento Normativo.   ●         Reducción de Cargas del Servidor.   ●         Liberación de Nombres de Usuario.   ●         Ahorro de Recursos.   ●         Seguridad Informática.
-Requisitos   asociados | ●         Autenticación del Administrador.   ●         Confirmación de Eliminación.   ●         Registros de Auditoría.   ●         Proceso de Eliminación Segura.   ●         Notificación al Usuario.   ●         Cumplimiento Legal.   ●         Permisos y Roles de Usuario.
+Objetivos   asociados |  ●         Gestión de la Base de Datos.  <br> ●         Seguridad de Datos. <br>  ●         Cumplimiento Normativo. <br>  ●         Reducción de Cargas del Servidor.  <br> ●         Liberación de Nombres de Usuario. <br>  ●         Ahorro de Recursos. <br>  ●         Seguridad Informática.
+Requisitos   asociados | ●         Autenticación del Administrador. <br>  ●         Confirmación de Eliminación.  <br> ●         Registros de Auditoría.   <br>●         Proceso de Eliminación Segura.   <br>●         Notificación al Usuario.   <br>●         Cumplimiento Legal.   <br>●         Permisos y Roles de Usuario.
 Descripción | La eliminación   de usuarios es una funcionalidad crítica en cualquier sistema que involucre   registros de usuario. A través de esta acción, los administradores pueden   retirar cuentas de usuarios por diversas razones, como cuentas inactivas,   cuentas duplicadas, violaciones de políticas de la plataforma o peticiones de   los propios usuarios.
 Precondición | El usuario que realiza la acción de   eliminación debe estar autenticado y tener los permisos adecuados. Esto   podría requerir que el usuario sea un administrador o tenga un rol específico   que le permita realizar esta acción.
 Secuencia   normal | Paso | Acción
