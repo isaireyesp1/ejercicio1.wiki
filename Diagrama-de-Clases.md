@@ -641,6 +641,8 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 <!--StartFragment-->
 
 
+# **DIAGRAMA DE CLASES**
+
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/fb82d70f-f7ec-4174-862c-fcbd620e0c5c)
 
 
