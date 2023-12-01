@@ -641,6 +641,12 @@ href="file:///C:/Users/isair/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 
 <body lang=ES-MX style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
+<div align="center">
+
+![logo superior](https://github.com/isaireyesp1/ejercicio1/assets/147105749/0e366c69-4908-4fb2-8ed7-e0db4687c027)
+
+</div>
+<br>
 
 <p class=MsoNormal align=center style='text-align:center'><span
 style='font-size:18.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
