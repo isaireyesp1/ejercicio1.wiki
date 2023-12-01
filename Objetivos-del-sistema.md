@@ -1,3 +1,5 @@
+# **OBJETIVOS DEL SISTEMA**
+
 **Optimización de la Experiencia del Usuario:**
 Mejorar la interfaz de usuario para que sea intuitiva, atractiva y altamente personalizable, facilitando la navegación y el proceso de compra.
 
