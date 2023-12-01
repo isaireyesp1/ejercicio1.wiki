@@ -117,10 +117,7 @@ mso-fareast-font-family:Arial'>Miércoles, 28 de noviembre del 2023.<o:p></o:p><
 ![logo inferior](https://github.com/isaireyesp1/ejercicio1/assets/147105749/51afcade-1ac0-4b85-92d6-c7adfbda9e29)
 
 
-</div>
 
 
-<!--EndFragment-->
-</body>
 
-</html>
+
