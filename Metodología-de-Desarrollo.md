@@ -1,3 +1,4 @@
+# **METODOLOGIA DE DESARROLLO**
 
 La metodología Scrum es un marco de trabajo ágil que organiza el trabajo en iteraciones llamadas "sprints", entregando incrementos de producto al final de cada uno. Define roles como Scrum Master, Product Owner y Equipo de Desarrollo, y utiliza un backlog de producto para gestionar las funcionalidades. Las reuniones clave incluyen Sprint Planning, Daily Scrum, Revisión del Sprint y Retrospectiva del Sprint. Scrum se basa en la transparencia, inspección y adaptación para permitir una entrega rápida y adaptarse a cambios en los requisitos del proyecto.
 
